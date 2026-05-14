@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="form-container">
+        <h2>Student Form</h2>
+        
+        <form id="studentForm" action="https://formspree.io/f/xwvyjdnw" method="POST">
+            <!-- Full Name -->
+            <div class="input-group">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" placeholder="Enter full name" required>
+            </div>
+
+            <!-- Roll Number -->
+            <div class="input-group">
+                <label for="rollNo">Roll Number:</label>
+                <input type="text" id="rollNo" name="rollNo" placeholder="e.g. FA21-BCS-001" required>
+            </div>
+
+            <!-- Email Address -->
+            <div class="input-group">
+                <label for="email">Email Address:</label>
+                <input type="email" id="email" name="email" placeholder="example@university.edu" required>
+            </div>
+
+            <!-- Contact Number -->
+            <div class="input-group">
+                <label for="phone">Contact Number:</label>
+                <input type="tel" id="phone" name="phone" placeholder="03XXXXXXXXX" required>
+            </div>
+
+            <!-- Department -->
+            <div class="input-group">
+                <label for="dept">Department:</label>
+                <input type="text" id="dept" name="dept" placeholder="e.g. Computer Science" required>
+            </div>
+
+            <!-- Current Semester -->
+            <div class="input-group">
+                <label for="semester">Current Semester:</label>
+                <select id="semester" name="semester">
+                    <option value="1st">1st Semester</option>
+                    <option value="2nd">2nd Semester</option>
+                    <option value="3rd">3rd Semester</option>
+                    <option value="4th">4th Semester</option>
+                    <option value="5th">5th Semester</option>
+                    <option value="6th">6th Semester</option>
+                    <option value="7th">7th Semester</option>
+                    <option value="8th">8th Semester</option>
+                </select>
+            </div>
+
+            <!-- CGPA / GPA Selection -->
+            <div class="grade-row">
+                <div class="input-group">
+                    <label for="scoreType">Score Type:</label>
+                    <select id="scoreType" name="scoreType">
+                        <option value="CGPA">CGPA</option>
+                        <option value="GPA">GPA</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="scoreValue">Obtained Score:</label>
+                    <input type="number" id="scoreValue" step="0.01" min="0" max="4" placeholder="0.00" required>
+                </div>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" id="submitBtn">Register Student</button>
+        </form>
+
+        <p id="messageDisplay"></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
